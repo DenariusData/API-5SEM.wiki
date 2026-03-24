@@ -167,6 +167,4 @@ Este modelo permite:
 ```
  
 ### Exemplo completo
-```
-Issue #12 → PR #20 (closes DenariusData/API-5SEM#12) → Commit abc1234
-```
+![github_projects_workflows](https://github.com/user-attachments/assets/d2eb9ee1-45a6-4011-8f6e-9a5bc9d7bd4c)
