@@ -38,14 +38,6 @@ Cada requisito deve ser criado como uma Issue contendo:
 - **Critérios de aceitação** — condições mensuráveis para considerar o requisito concluído
 - **Labels** — classificação por área de atuação
  
-### Templates disponíveis
- 
-| Template | Link |
-|---|---|
-| Frontend | [frontend-task.md](https://github.com/DenariusData/API-5SEM/blob/b678293dd00cc2314e745633cd3d68002f89dc69/.github/ISSUE_TEMPLATE/frontend-task.md) |
-| Backend | [backend-task.md](https://github.com/DenariusData/API-5SEM/blob/b678293dd00cc2314e745633cd3d68002f89dc69/.github/ISSUE_TEMPLATE/backend-task.md) |
-| ETL | [etl-task.md](https://github.com/DenariusData/API-5SEM/blob/b678293dd00cc2314e745633cd3d68002f89dc69/.github/ISSUE_TEMPLATE/etl-task.md) |
- 
 ### Labels
  
 As Issues são classificadas pelas seguintes labels:
@@ -58,18 +50,60 @@ As Issues são classificadas pelas seguintes labels:
 | ![Frontend](https://img.shields.io/github/issues/DenariusData/API-5SEM/frontend) | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen%20label%3Afrontend) |
  
 > Labels podem ser gerenciadas [aqui](https://github.com/DenariusData/API-5SEM/labels).
+
+### Field: Requirement
+
+Cada Issue possui o field customizado **Requirement** no GitHub Projects, que indica o requisito funcional ou não funcional ao qual a Issue está vinculada.
+
+**Requisitos Funcionais**
+
+| Requisito | Issues |
+|---|---|
+| RF01 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF01) |
+| RF02 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF02) |
+| RF03 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF03) |
+| RF04 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF04) |
+| RF05 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF05) |
+| RF06 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF06) |
+| RF07 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF07) |
+| RF08 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF08) |
+| RF09 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF09) |
+| RF10 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF10) |
+| RF11 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF11) |
+| RF12 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF12) |
+
+**Requisitos Não Funcionais**
+
+| Requisito | Issues |
+|---|---|
+| RNF01 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF01) |
+| RNF02 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF02) |
+| RNF03 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF03) |
+| RNF04 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF04) |
+| RNF05 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF05) |
+| RNF06 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF06) |
+| RNF07 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF07) |
+| RNF08 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF08) |
+
+> O field **Requirement** é gerenciado diretamente no [GitHub Projects](https://github.com/orgs/DenariusData/projects).
  
 ---
  
 ## Rastreamento de implementação
-A implementação de um requisito deve ser vinculada à Issue através de Pull Requests.
- 
 
-### Exemplo de PR 
+A implementação de um requisito deve ser vinculada à Issue através de Pull Requests.
+
+### Padrão de PR
+
+Como os PRs são abertos nos repositórios dos submodules (`FRONTEND`, `BACKEND`, `ETL`) e as Issues ficam no repositório principal (`API-5SEM`), é obrigatório usar a referência cross-repo no corpo do PR:
+
 ```
 feat: login page implementation
+
 closes DenariusData/API-5SEM#12
 ```
+
+> **Importante:** usar apenas o link da Issue **não** fecha a Issue automaticamente. É obrigatório usar a palavra-chave `closes` seguida da referência.
 
 Quando o PR é aprovado e mergeado:
 - a Issue é **fechada automaticamente**
@@ -93,6 +127,23 @@ O backlog é gerenciado através do **GitHub Projects**, utilizando um board Kan
 | `In Progress` | Em desenvolvimento |
 | `Review` | Aguardando revisão via Pull Request |
 | `Done` | Concluídos e mergeados |
+
+### Workflows automáticos
+
+O Project utiliza os seguintes workflows nativos do GitHub Projects para mover os cards automaticamente:
+
+| Workflow | Gatilho | Ação |
+|---|---|---|
+| **Pull request linked to issue** | PR aberto com `closes #N` | Move para `In progress` |
+| **Item closed** | Issue fechada após merge | Move para `Done` |
+| **Pull request merged** | PR mergeado | Move para `Done` |
+| **Item added to project** | Issue adicionada ao project | Move para `Backlog` |
+| **Auto-add to project** | Issue criada no repositório | Adiciona ao project automaticamente |
+| **Code review approved** | PR aprovado | Move para Arppoved |
+| **Code changes requested** | Solicitação de mudanças no PR | Move para In review (para caso esteja Approved) |
+
+
+> Os workflows são configurados em **Settings → Workflows** no GitHub Projects.
  
 ---
  
@@ -112,11 +163,11 @@ Este modelo permite:
 1.  Criar Issue (requisito)
 2.  Adicionar labels e incluir no Project
 3.  Criar branch relacionada ao requisito
-4.  Criar Pull Request referenciando a Issue
-5.  Após merge, Issue é fechada automaticamente
+4.  Criar Pull Request referenciando a Issue com "closes DenariusData/API-5SEM#N"
+5.  Após merge, Issue é fechada automaticamente e card vai para Done
 ```
  
 ### Exemplo completo
 ```
-Issue #12 → PR #20 → Commit abc1234
+Issue #12 → PR #20 (closes DenariusData/API-5SEM#12) → Commit abc1234
 ```
