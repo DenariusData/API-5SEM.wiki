@@ -1,5 +1,3 @@
-# Requirements Tracking
- 
 ## Visão geral
  
 Este projeto utiliza o sistema de Issues do GitHub como fonte única de requisitos.
