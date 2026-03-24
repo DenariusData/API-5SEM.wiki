@@ -56,31 +56,33 @@ Cada Issue possui o field customizado **Requirement** no GitHub Projects, que in
 
 | Requisito | Issues |
 |---|---|
-| RF01 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF01) |
-| RF02 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF02) |
-| RF03 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF03) |
-| RF04 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF04) |
-| RF05 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF05) |
-| RF06 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF06) |
-| RF07 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF07) |
-| RF08 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF08) |
-| RF09 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF09) |
-| RF10 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF10) |
-| RF11 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF11) |
-| RF12 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RF12) |
+| RF01 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF01) |
+| RF02 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF02) |
+| RF03 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF03) |
+| RF04 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF04) |
+| RF05 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF05) |
+| RF04 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF04) |
+| RF05 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF05) |
+| RF06 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF06) |
+| RF07 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF07) |
+| RF08 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF08) |
+| RF09 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF09) |
+| RF10 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF10) |
+| RF11 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF11) |
+| RF12 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARF12) |
 
 **Requisitos Não Funcionais**
 
 | Requisito | Issues |
 |---|---|
-| RNF01 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF01) |
-| RNF02 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF02) |
-| RNF03 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF03) |
-| RNF04 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF04) |
-| RNF05 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF05) |
-| RNF06 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF06) |
-| RNF07 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF07) |
-| RNF08 | [Ver Issues](https://github.com/DenariusData/API-5SEM/issues?q=state%3Aopen+RNF08) |
+| RNF01 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARNF01) |
+| RNF02 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARNF02) |
+| RNF03 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARNF03) |
+| RNF04 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARNF04) |
+| RNF05 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARNF05) |
+| RNF06 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARNF06) |
+| RNF07 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARNF07) |
+| RNF08 | [Ver Issues](https://github.com/orgs/DenariusData/projects/2/views/6?filterQuery=requirement%3ARNF08) |
 
 > O field **Requirement** é gerenciado diretamente no [GitHub Projects](https://github.com/orgs/DenariusData/projects).
  
