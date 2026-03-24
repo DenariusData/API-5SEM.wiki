@@ -3,10 +3,10 @@
 ## Visão geral
  
 Este projeto utiliza o sistema de Issues do GitHub como fonte única de requisitos.
-Cada *Issue representa um requisito funcional* ou técnico do sistema.
  
 A rastreabilidade é realizada através da integração entre:
  
+- Requisitos
 - Issues
 - Pull Requests
 - Commits
@@ -29,13 +29,12 @@ O sistema é dividido em quatro repositórios:
  
 ---
  
-## Estrutura de requisitos (Issue)
+## Estrutura das Issues
  
-Cada requisito deve ser criado como uma Issue contendo:
+Cada issue deve ser criada contendo:
  
 - **Título** — descrição objetiva do requisito
 - **Descrição** — contexto e detalhamento da funcionalidade
-- **Critérios de aceitação** — condições mensuráveis para considerar o requisito concluído
 - **Labels** — classificação por área de atuação
  
 ### Labels
