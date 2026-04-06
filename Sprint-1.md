@@ -1,5 +1,3 @@
-# Sprint 1
-
 ## Modelagem do DW
 <img width="1500" height="1067" alt="modelo_estrela" src="https://github.com/user-attachments/assets/5d8eb9de-ed13-4f70-96f6-d98617636c1d" />
 
